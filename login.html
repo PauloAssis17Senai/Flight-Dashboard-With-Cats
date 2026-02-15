@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="css/stylelogin.css">
+    <title>Login</title>
+</head>
+
+<body>
+    <main>
+        <img src="assets/cartoon-cat-6761858_1280.png" alt=""
+                width="90px" height="75px" margin="10px">
+        <h1>Portal de Voo</h1>
+        
+        <!-- Valida se as credenciais inseridas correspondem ao usuário de teste (logica em login.js)-->
+        <form onsubmit="return checkLogin()">
+
+            <div class="campo">
+                <label>Id do piloto:</label> <br>
+                <input type="text" id="id-piloto" name="idPiloto" placeholder="Ex: AC-117" required minlength="6">
+            </div>
+
+            <div class="campo">
+                <label>Senha:</label> <br>
+                <input type="password" id="senha" name="senhaPiloto" required>
+            </div>
+
+
+            <button type="submit">Login</button>
+        </form>
+    </main>
+    <!-- Script responsável pela validação do login -->
+    <script src="js/login.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <title>Projeto</title>
+</head>
+
+<body>
+    <header>
+        <img src="assets/cartoon-cat-6761858_1280.png" alt=""
+                width="60px" height="50px" margin="10px">
+
+        <button id="tema">Trocar tema</button>
+
+        <a href="login.html">Sair (Log Out)</a>
+    </header>
+
+    <main>
+        <!-- conteiner pricipal das seções do painel -->
+        <section id="sctInv">
+
+            <section id="sct1">
+                <h1>Status da Frota</h1>
+                <!-- Cards com status das aeronaves -->
+                <section id="sct3">
+                    <div class="aviao">
+                        <img class="imgAviao"
+                            src="https://aeroin.net/wp-content/uploads/2021/12/Azul-E190-PR-AZL-21120901.jpg" alt="">
+                        <h2>AeroCuesta E-190</h2>
+                        <p>Status: no hangar</p>
+                        <p>Próximo Voo: 14:00</p>
+                    </div>
+                    <div class="aviao">
+                        <img class="imgAviao"
+                            src="https://cdn.panrotas.com.br/portal-panrotas-statics/media-files-cache/347955/a28419b70222a96e7a2ea3eaf5f68d82aeronave3.000caravansnoceuazul/0,34,2560,1528/1206,720,0.27/0/default.jpg"
+                            alt="">
+                        <h2>AeroCuesta C-208</h2>
+                        <p>Status: Em Voo</p>
+                        <p>Destino: Avaré(AVX)</p>
+                    </div>
+                </section>
+            </section>
+            
+            <section id="sct2">
+                <h1>Plano de Voo do Dia</h1>
+                <img id="mapa"
+                    src="https://static.vecteezy.com/ti/vetor-gratis/p1/2838526-aviao-linha-caminho-ar-aviao-voo-rota-com-ponto-inicial-e-traco-linha-traco-aviao-icone-sobre-mapa-mundo-conceito-ilustracao-vetor.jpg"
+                    alt="">
+                <p>Miau mew mew, meow miau. - Miau meow miau miau</p>
+            </section>
+
+            <!-- seções de baixo -->
+            <section class="menores">
+                <h1>Meteorologia (METAR)</h1>
+                <p>Condções de voo visual (VMC) em todo o setor. Vento110/05 CAVOK</p>
+            </section>
+            <section class="menores">
+                <h1>Relatório de Manuntenção</h1>
+                <p>Todas as Aeronaves com Manuntenção em Dia</p>
+            </section>
+        </section>
+
+        <!-- perfil do piloto -->
+        <aside>
+            <h2 class="negrito">Perfil do Piloto</h2>
+            <img id="fotoPerfil" src="https://i.etsystatic.com/18172150/r/il/dcb851/4790226635/il_fullxfull.4790226635_bf08.jpg"
+                alt="">
+            <p class="negrito">Cmdte. Silva (AC-117)</p>
+            <p>Horas de Voo: 337</p>
+            <div id="statusPerfil">
+                <p>Status: Online</p>
+                <div id="bolaVerde"></div>
+            </div>
+
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - AeroCuesta Taxí Aéreo - Botucatu/SP</p>
+    </footer>
+
+    <!-- Script responsável pela troca de tema -->
+    <script src="js/index.js"></script>
+</body>
+
+</html>
